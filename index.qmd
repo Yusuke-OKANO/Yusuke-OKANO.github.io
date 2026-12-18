@@ -26,7 +26,7 @@ My research lies at the intersection of health economics and environmental econo
 
 ### The Health Returns to School Air Conditioning: Evidence from Summer Ambulance Use in Japan
 
-*2nd R&R at The European Journal of Health Economics.*
+*Minor revision requested at The European Journal of Health Economics.*
 
 This paper studies whether classroom air conditioning improves child health, 
 using school-origin ambulance use in Japan and quasi-experimental variation 
@@ -54,3 +54,5 @@ home-origin ambulance use and how the health response varies with outdoor temper
 Graduate School of Economics, Hitotsubashi University
 
 Email: yokano.amecon[at]gmail.com
+
+University Email: ed255003[at]g.hit-u.ac.jp
